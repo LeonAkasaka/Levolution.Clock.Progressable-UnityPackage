@@ -1,0 +1,20 @@
+{
+    "name": "levolution.clock.progressable",
+    "displayName": "Levolution Clock Progressable",
+    "version": "0.1.0-preview",
+    "description": "Clock-driven progress and value interpolation primitives for Levolution Clock.",
+    "unity": "2020.3",
+    "author": {
+        "name": "Leon Akasaka",
+        "url": "https://github.com/LeonAkasaka"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/LeonAkasaka/Levolution.Clock.Progressable-UnityPackage.git"
+    },
+    "keywords": ["time", "clock", "progress", "interpolation"],
+    "dependencies": {
+        "levolution.clock": "0.1.1-preview"
+    },
+    "license": "MIT"
+}
